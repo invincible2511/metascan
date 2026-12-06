@@ -1,0 +1,12 @@
+# Binaries
+/metascan
+/metascan.exe
+/dist/
+*.test
+*.out
+
+# Local snapshots and editor files
+*.snapshot.json
+.idea/
+.vscode/
+.DS_Store
